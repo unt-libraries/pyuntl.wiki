@@ -1,5 +1,5 @@
 **This document is to familiarize the reader with the process of disseminating untl xml files (or file-like objects) into a variety of other formats, notably, the Dublin Core and Highwire standards. The pyuntl module is located at https://github.com/unt-libraries/pyuntl.git and it is advised you check out and read along through the code as you examine the following examples.**
-
+## 
 **convert untl.xml file to python dictionary**
 
 ```python
@@ -9,6 +9,7 @@
  import StringIO
  untl_dc_dict = untlxml2py(StringIO.StringIO(untl_string))
 ```
+## 
 **convert untl.xml to to dublin core xml**
 ```python
 from pyuntl.untldoc import untlxml2py, generate_dc_xml
