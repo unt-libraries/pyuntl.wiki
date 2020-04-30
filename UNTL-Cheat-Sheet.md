@@ -2,8 +2,7 @@
 ## Loading Records
 ```python
 from pyuntl.untl_structure import PYUNTL_DISPATCH
-from pyuntl.untldoc import untlxml2py, generate_dc_xml, dcdict2rdfpy, generate_dc_txt, untlpy2highwirepy, generate_highwire_text, untlpy2highwirepy, generate_highwire_xml, generate_untl_json, untljson2py
-from pyuntl.metadata_generator import py2dict, pydict2xml 
+from pyuntl.untldoc import untlpydict2xmlstring, untlpy2dict
 
 record = PYUNTL_DISPATCH["metadata"]()
 title = PYUNTL_DISPATCH["title"]()
