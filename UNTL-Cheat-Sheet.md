@@ -61,18 +61,18 @@ from pyuntl.untldoc import untlxml2py, untlpy2highwirepy
 untl_dc_dict = untlxml2py(untl_filename)
 hw_dict = untlpy2highwirepy(untl_dc_dict)
 ```
-**Load untl python file and convert it to untl xml serialization**
+**convert untl python file to untl xml serialization**
 ```python
 from pyuntl.metadata_generator import py2dict, pydict2xml
 untl_dict = py2dict(untl_element)
 untl_xml = pydict2xml(xml_filename, untl_dict)
 ```
-**Convert untl elements into a json structure**
+**convert untl elements into a json structure**
 ```python
 from pyuntl.untldoc import generate_untl_json
 untl_json = generate_untl_json(untl_elements)
 ```
-**Convert untl json into a Python object**
+**convert untl json into a Python object**
 ```python
 from pyuntl.untldoc import untljson2py
 untl_py = untljson2py(untl_json)
