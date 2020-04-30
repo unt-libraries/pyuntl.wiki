@@ -16,7 +16,6 @@ untl_xml = pydict2xml(xml_filename, untl_dict)
  import StringIO
  untl_dc_dict = untlxml2py(StringIO.StringIO(untl_string))
 ```
-## 
 **convert untl.xml to to dublin core xml**
 ```python
 from pyuntl.untldoc import untlxml2py, generate_dc_xml
