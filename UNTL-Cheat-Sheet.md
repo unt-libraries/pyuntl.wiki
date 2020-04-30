@@ -1,17 +1,8 @@
 **This document is to familiarize the reader with the process of disseminating untl xml files (or file-like objects) into a variety of other formats, notably, the Dublin Core and Highwire standards. The pyuntl module is located at https://github.com/unt-libraries/pyuntl.git and it is advised you check out and read along through the code as you examine the following examples.**
 ## Loading Records
 ```python
-from pyuntl.untldoc import untlxml2py
-from pyuntl.untldoc import untlxml2py, generate_dc_xml
-from pyuntl.untldoc import untlxml2py, dcdict2rdfpy
-from pyuntl.untldoc import untlxml2py, generate_dc_txt
-from pyuntl.untldoc import untlxml2py
-from pyuntl.untldoc import untlxml2py, untlpy2highwirepy, generate_highwire_text
-from pyuntl.untldoc import untlxml2py, untlpy2highwirepy, generate_highwire_xml
-from pyuntl.untldoc import untlxml2py, untlpy2highwirepy
-from pyuntl.metadata_generator import py2dict, pydict2xml
-from pyuntl.untldoc import generate_untl_json
-from pyuntl.untldoc import untljson2py
+from pyuntl.untldoc import untlxml2py, generate_dc_xml, dcdict2rdfpy, generate_dc_txt, untlpy2highwirepy, generate_highwire_text, untlpy2highwirepy, generate_highwire_xml, generate_untl_json, untljson2py
+from pyuntl.metadata_generator import py2dict, pydict2xml 
 ```
 ## Export Formats
 **convert untl.xml file to python dictionary**
