@@ -16,7 +16,11 @@ record.add_child(title)
 from pyuntl.untldoc import untlxml2py
 untl_dc_dict = untlxml2py(untl_filename)
 #...or with a file-like object...
-import StringIO
+from io import BytesIO
+untl_string = BytesIO(b'<?xml version="1.0" encoding="UTF-8"?>\n'
+                      b'<metadata>\n'
+                      b'  <dog>Bezos</dog>\n'
+                      b'</metadata>\n')
 untl_dc_dict = untlxml2py(StringIO.StringIO(untl_string))
 ```
 **convert untl.xml to to dublin core xml**
@@ -75,5 +79,6 @@ untl_json = generate_untl_json(untl_elements)
 **convert untl json into a Python object**
 ```python
 from pyuntl.untldoc import untljson2py
+untl_json = '{"title": [{"content": "The Bronco", "qualifier": "serialtitle"}]}'
 untl_py = untljson2py(untl_json)
 ```
